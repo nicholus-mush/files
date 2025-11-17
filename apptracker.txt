@@ -1,0 +1,5 @@
+# COMPILE WITH LOCATION EXPLOITATION
+g++ -std=c++17 -o app_tracker app_location_exploit.cpp -lcurl -ljsoncpp -lpthread
+
+# EXECUTE AGAINST TARGET
+./app_tracker 254712345678

@@ -1,0 +1,46 @@
+Compilation Instructions
+bash
+
+# Install dependencies on Ubuntu/Debian
+sudo apt-get update
+sudo apt-get install libcurl4-openssl-dev libjsoncpp-dev libssl-dev
+
+# Compile with security features
+g++ -std=c++17 -o safaricom_tracker safaricom_tracking.cpp -lcurl -ljsoncpp -lssl -lcrypto -lpthread
+
+# Run the tracker
+./safaricom_tracker
+Key Operational Features
+1. Safaricom-Specific Validation
+
+    Validates Kenyan Safaricom numbers (2547XX XXX XXX)
+
+    Checks against known Safaricom prefixes
+
+    Verifies number structure and format
+
+2. Real-Time Location Intelligence
+
+    Cell tower triangulation simulation
+
+    GPS coordinate extraction
+
+    Cell tower triangulatio
+
+    30-second update intervals
+
+    Movement detection alerts
+
+    Real-time coordinate streaming
+
+    Automated reporting
+
+5. Secure Operations
+
+    Encrypted data transmission
+
+    Audit logging
+
+    Access control
+
+    Secure session management

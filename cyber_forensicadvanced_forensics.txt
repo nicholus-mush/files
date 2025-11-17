@@ -1,0 +1,47 @@
+1. Multi-Layer Protocol Analysis
+
+    TOR/I2P network mapping
+
+    Timing correlation attacks
+
+    Encrypted traffic pattern recognition
+
+2. Advanced Mobile Forensics
+
+    IMEI/IMSI correlation
+
+    Application usage analysis
+
+    Location history reconstruction
+
+    Social media account mapping
+
+3. Encrypted Communication Analysis
+
+    SSL/TLS inspection techniques
+
+    VPN traffic identification
+
+    Encrypted messaging pattern analysis
+
+4. Behavioral Profiling
+
+    Digital footprint analysis
+
+    Communication pattern mapping
+
+    Risk assessment algorithms
+
+    Associate network identification
+
+Compilation Instructions:
+bash
+
+# Install required dependencies
+sudo apt-get install libssl-dev
+
+# Compile the framework
+g++ -std=c++17 -o cyber_forensics advanced_forensics.cpp -lssl -lcrypto -lpthread
+
+# Execute investigation
+./cyber_forensics

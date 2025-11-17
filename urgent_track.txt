@@ -1,0 +1,8 @@
+🎯 COMPILE AND RUN IMMEDIATELY
+bash
+
+# COMPILE (works on any system)
+g++ -std=c++17 -o urgent_track immediate_tracker.cpp -lpthread
+
+# EXECUTE
+./urgent_track

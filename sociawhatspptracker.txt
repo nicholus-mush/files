@@ -1,0 +1,48 @@
+Key Advantages of Social Media Tracking
+🎯 WHY SOCIAL MEDIA IS BETTER:
+
+    Real-time GPS Data - WhatsApp Live Location sharing provides exact coordinates
+
+    Bypasses Carrier Limitations - No need for carrier cooperation
+
+    Rich Metadata - Photos, videos, messages contain location data
+
+    Cross-Platform Intelligence - Correlate data from multiple sources
+
+    Behavioral Patterns - Check-ins, posts reveal routines and locations
+
+ LOCATION SOURCES AVAILABLE:
+
+WhatsApp:
+
+    Live Location sharing (exact GPS)
+
+    Media EXIF data (photo locations)
+
+    IP address from WhatsApp Web
+
+    Call data network triangulation
+
+Facebook/Messenger:
+
+    Location sharing in Messenger
+
+    Check-in history
+
+    Photo location tags
+
+    IP geolocatio
+
+
+stagram:
+
+    Location tags in posts
+
+    Story location stickers
+
+    Photo geotags
+
+Compilation
+bash
+
+g++ -std=c++17 -o social_tracker social_media_tracking.cpp -lcurl -ljsoncpp -lssl -lcrypto -lpthread
